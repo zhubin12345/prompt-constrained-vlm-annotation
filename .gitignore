@@ -1,0 +1,41 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Packaging / PyInstaller
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Secrets and local configuration (never commit API keys)
+.env
+.env.*
+!.env.example
+*.key
+secrets.json
+config.local.json
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local run outputs and logs
+output/
+outputs/
+results_out/
+*.log
+*.failures.jsonl

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+main.py -text
+logic.py -text
+logic_v34_20260326.py -text
+styles.py -text
+*.png binary

@@ -1,0 +1,97 @@
+{
+  "cat_map": {
+    "bluegrass": 0,
+    "chenopodium album": 1,
+    "cirsium setosum": 2,
+    "corn": 3,
+    "sedge": 4
+  },
+  "nms_threshold": 0.5,
+  "iou_threshold": 0.5,
+  "items": [
+    {
+      "id": "demo_01",
+      "target_class": "bluegrass",
+      "prompt_mode": "V1",
+      "raw_content": "检测结果如下：\n[300, 120, 720, 380, bluegrass]",
+      "gt_xyxy_01": [
+        [
+          0.12,
+          0.3,
+          0.38,
+          0.72
+        ]
+      ]
+    },
+    {
+      "id": "demo_02",
+      "target_class": "bluegrass",
+      "prompt_mode": "V1",
+      "raw_content": "[100, 500, 550, 680, bluegrass]",
+      "gt_xyxy_01": [
+        [
+          0.5,
+          0.1,
+          0.68,
+          0.55
+        ]
+      ]
+    },
+    {
+      "id": "demo_03",
+      "target_class": "corn",
+      "prompt_mode": "V1",
+      "raw_content": "[400, 200, 850, 520, corn]",
+      "gt_xyxy_01": [
+        [
+          0.2,
+          0.4,
+          0.52,
+          0.85
+        ]
+      ]
+    },
+    {
+      "id": "demo_04",
+      "target_class": "corn",
+      "prompt_mode": "V1",
+      "raw_content": "检测结果如下：\n[350, 550, 800, 750, corn]",
+      "gt_xyxy_01": [
+        [
+          0.55,
+          0.35,
+          0.75,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "demo_05",
+      "target_class": "sedge",
+      "prompt_mode": "V1",
+      "raw_content": "[220, 80, 660, 300, sedge]",
+      "gt_xyxy_01": [
+        [
+          0.08,
+          0.22,
+          0.3,
+          0.66
+        ]
+      ]
+    },
+    {
+      "id": "demo_06",
+      "target_class": "sedge",
+      "prompt_mode": "V1",
+      "raw_content": "[150, 450, 500, 700, sedge]",
+      "gt_xyxy_01": [
+        [
+          0.45,
+          0.15,
+          0.7,
+          0.5
+        ]
+      ]
+    }
+  ]
+}

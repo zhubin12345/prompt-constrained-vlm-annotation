@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Prompt-Constrained Multimodal LLM Auto-Annotation Desktop Tool"
+authors:
+  - given-names: Bin
+    family-names: Zhu
+  - given-names: Qingqing
+    family-names: Wang
+  - given-names: Peng
+    family-names: Zhou
+  - given-names: Zhaojun
+    family-names: Chen
+  - given-names: Xiaolong
+    family-names: Ding
+  - given-names: Ru
+    family-names: Yang
+date-released: 2026-12-28
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Prompt-Constrained Structured Multimodal LLM Pipeline for High-Recall Open-Vocabulary Object-Detection Annotation"
+  authors:
+    - given-names: Bin
+      family-names: Zhu
+    - given-names: Qingqing
+      family-names: Wang
+    - given-names: Peng
+      family-names: Zhou
+    - given-names: Zhaojun
+      family-names: Chen
+    - given-names: Xiaolong
+      family-names: Ding
+    - given-names: Ru
+      family-names: Yang
+  year: 2026
+repository-code: https://github.com/zhubin12345/prompt-constrained-vlm-annotation
